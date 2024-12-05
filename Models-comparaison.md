@@ -11,3 +11,8 @@
 |RX/TX Channels   |1             |2 (pigtail->sma)    |2    |2(pigtail->sma)         |2(pigtail->sma)            |2 |
 |Ref Clock   |TCXO 40MHZ 20ppm   |TCXO 40MHZ 20ppm    |VCTCXO 40MHZ 0.5ppm    |VCTCXO 40MHZ 0.5ppm         |  VCTCXO 40MHZ 2ppm          |
 |[Transmit Power|6dbm   |6dbm    |    |        |10dbm          |? |
+|Max Rx Bandwidth USB |9.25Mhz  |9.25Mhz    |  |        |x          | |
+|Max Rx Bandwidth IP/USB RNDIS |8.5Mhz   |8.5Mhz    |    |        |   x       | |
+|Max Rx Bandwidth IP/USB CDC |   |    |    |        |   x       | |
+|Max Rx Bandwidth IP (otg adapter) |3.25Mhz   |3.25Mhz    |3.25Mhz    |        | x         | |
+|Max Rx Bandwidth IP Gbe |x   |x    |    |        |          | |
