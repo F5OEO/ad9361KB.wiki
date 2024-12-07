@@ -1,6 +1,6 @@
-# Models comparaison
+# Hardware
 
-|   Name   |   Pluto Revb |   Pluto Revc |   Pluto+ |   Pluto+ Rev2 | Antsdr e200 | LibreSdr/ZynqSdr |
+|      |   Pluto Revb |   Pluto Revc |   Pluto+ |   Pluto+ Rev2 | Antsdr e200 | LibreSdr/ZynqSdr |
 |---       |:-:           |:-:           |:-:       |:-:            |:-:          |:-:|
 |Manufacturer       |Analog Device             |Analog Device     |  ?  |? clone            |AntSDR            |? |
 |RF Chipset       |AD9363             |AD9363     |AD9363    |AD9363            |AD9363            |AD9363 |
@@ -18,3 +18,15 @@
 |Max Rx Bandwidth IP/USB ecm | 7.5Mhz  |7.5Mhz    |  NA  |   NA     |   x       | |
 |Max Rx Bandwidth IP (otg adapter) |3.25Mhz   |3.25Mhz    | NA   | NA       | x         | |
 |Max Rx Bandwidth IP Gbe |x   |x    | 20Mhz   | 20Mhz       |          | |
+
+
+
+# Software
+
+|      |   Pluto Revb |   Pluto Revc |   Pluto+ |   Pluto+ Rev2 | Antsdr e200 | LibreSdr/ZynqSdr |
+|---       |:-:           |:-:           |:-:       |:-:            |:-:          |:-:|
+|Official Firmware base   |0.39           |0.39           |0.33       |0.33            |0.37          |:-:|
+|Latest Firmware date   |Oct 15, 2024            |Oct 15, 2024           |Jun 18, 2021       |:-:            |:-:          |:-:|
+|Linux Kernel version   |6.1           |6.1           |5.4       |5.4            |:-:          |:-:|
+
+
