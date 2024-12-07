@@ -9,7 +9,7 @@
 |USB debug      |No             |Yes|Yes     |No    |No            |Yes            |yes |yes |
 |FPGA      |7010             |7010  |7010     |7010    |7010            |7020            |7020 |7020 |
 |GigaEthernet  |no             |no|no     |yes    |yes            |yes            |yes |yes |
-|RX/TX Channels   |1             |2 (pigtail->sma) |2 (pigtail->sma)    |2    |2(pigtail->sma)         |2(pigtail->sma)            |2 |2 |
+|RX/TX Channels   |1             |2 (pigtail->sma) |2 (pigtail->sma)    |2    |2(pigtail->sma)         |2(pigtail->sma)            |2 |1 |
 |Ref Clock   |TCXO 40MHZ 20ppm   |TCXO 40MHZ 20ppm |TCXO 40MHZ 20ppm ?   |VCTCXO 40MHZ 0.5ppm    |VCTCXO 40MHZ 0.5ppm         |  VCTCXO 40MHZ 2ppm          |?         |
 |Ext Clock   | No : soldering needed    |Yes |Yes but BUG    |Yes by jumper   |Yes         |  Yes          | Yes |Yes |
 |Transmit Power|6dbm   |6dbm |6dbm    |    |        |10dbm          |? |? |
