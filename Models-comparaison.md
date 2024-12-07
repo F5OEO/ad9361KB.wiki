@@ -29,5 +29,5 @@
 |Official Firmware base   |0.39           |0.39|0.37           |0.33       |0.33            |0.37          |:-:|
 |Latest Firmware date   |Oct 15, 2024            |Sep 20, 2023           |Jun 18, 2021       |:-:            |:-:          |:-:|
 |Linux Kernel version   |6.1           |6.1          |5.10  |5.4       |5.4            |:-:          |:-:|
-
+|[Tezuka Firmware support](https://github.com/F5OEO/tezuka_fw)  |yes           |yes          |yes  |yes      |yes            |yes          |in progress|
 
