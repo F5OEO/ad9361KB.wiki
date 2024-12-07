@@ -3,6 +3,7 @@
 |      |   Pluto Revb |   Pluto Revc |Pluto Revc clone|   Pluto+ |   Pluto+ (3.3v) | Antsdr e200 | LibreSdr/ZynqSdr |
 |---       |:-:           |:-:           |:-:       |:-: |:-:            |:-:          |:-:|
 |Manufacturer       |Analog Device             |Analog Device     |  PIAASDR  |Justin Peng/Howard Su| clone            |AntSDR            |? |
+|Common price       |Replaced by Rev C             |280Euros     |170Euros |replaced by 3.3v ?    |234Euros            |430Euros           |190Euros |
 |RF Chipset       |AD9363             |AD9363     |AD9363 |AD9363    |AD9363            |AD9363            |AD9363 |
 |USB OTG      |Yes             |Yes     |Yes |Yes    |Yes            |No            |yes |
 |USB debug      |No             |Yes|Yes     |No    |No            |Yes            |yes |
